@@ -1,0 +1,9 @@
+tensorflow
+numpy
+opencv-python
+scikit-learn
+matplotlib
+seaborn
+gradio
+kaggle
+joblib
